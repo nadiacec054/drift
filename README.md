@@ -13,34 +13,27 @@ Core Objectives
 - Demonstrate behavioral authentication as an additional security layer
 
 workflow :
+```mermaid
 flowchart TD
 
 A[User Opens Login Page] --> B[Enter Username & Password]
-
 B --> C[Complete CAPTCHA]
-
 C --> D[Collect Behavioral Telemetry]
 
 D --> E[Mouse Features]
-
 D --> F[Keyboard Features]
-
 D --> G[Session Features]
 
 E --> H[Feature Engineering]
-
 F --> H
-
 G --> H
 
-H --> I[Machine Learning Classifier]
-
+H --> I[ML Classifier]
 I --> J[Generate Risk Score]
 
 J --> K{Risk Level}
 
 K -->|Low| L[Allow Login]
-
 K -->|Medium| M[Additional Verification]
-
-K -->|High| N[Flag Suspicious Attempt]
+K -->|High| N[Flag Suspicious]
+```
