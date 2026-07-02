@@ -1,0 +1,19 @@
+telemetry to be noted:
+
+mouse:
+mouse movement coordinates
+average speed
+total distance
+click count
+click intervals
+scroll count
+
+keyboard:
+typing speed
+dwell time
+flight time
+backspace count
+
+session:
+login duration
+idle time
